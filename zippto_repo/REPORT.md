@@ -39,6 +39,16 @@ Margin = 22% × (GMV − discount) + delivery fee − rider − ₹7 packaging �
 ## Experiment
 Split 21,098 / 20,902 (SRM p=0.34). Pre-launch orders per user are balanced (p=0.83), as is city mix. Conversion, night AOV and day orders show no significant difference. Night orders per user: +0.097 (95% CI 0.067 to 0.126). Full output: `experiment.py`. The fading lift is consistent with a novelty effect.
 
+| Metric (per assigned user) | Free | Control | 95% CI of difference | p |
+|---|---|---|---|---|
+| Conversion (any night order) | 21.5% | 21.2% | -0.4 to 1.1 pts | 0.38 |
+| Night orders | 0.747 | 0.650 | 0.067 to 0.126 | <0.001 |
+| Night AOV (₹, ordering users) | 473.9 | 474.3 | -6.4 to 5.6 | 0.88 |
+| Night margin before store cost (₹) | 27.8 | 40.3 | -14.2 to -10.8 | <0.001 |
+| Total margin before store cost (₹) | 364.4 | 371.8 | -13.8 to -1.2 | 0.02 |
+
+Weekly lift in night orders, weeks 1 to 8: 36.6%, 27.2%, 12.0%, 14.4%, 10.2%, 12.5%, 7.5%, 0.0%.
+
 ## Bonus: do night users order more by day?
 No. Since launch they placed 3.44 day orders each, against 3.62 for other ordering customers. This is descriptive, not causal.
 
