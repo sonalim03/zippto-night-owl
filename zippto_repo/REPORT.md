@@ -61,9 +61,9 @@ Split 21,098 / 20,902 (SRM p=0.34). Pre-launch orders per user are balanced (p=0
 | Night margin before store cost (₹) | 27.8 | 40.3 | -14.2 to -10.8 | <0.001 |
 | Total margin before store cost (₹) | 364.4 | 371.8 | -13.8 to -1.2 | 0.02 |
 
-Weekly lift in night orders, weeks 1 to 8: 36.6%, 27.2%, 12.0%, 14.4%, 10.2%, 12.5%, 7.5%, 0.0%.
+Weekly lift in night orders, weeks 9 to 16: 36.6%, 27.2%, 12.0%, 14.4%, 10.2%, 12.5%, 7.5%, 0.0%.
 
-One imbalance: 86.8% of the free group had ordered before launch, against 85.8% of control (p = 0.002). Adjusting for pre-launch orders leaves the night-order lift at +0.097 and the total margin difference before store cost at −₹7.06 (95% CI −₹12.24 to −₹1.89).
+One imbalance: 86.8% of the free group had ordered before launch, against 85.8% of control (p = 0.002). Adjusting for pre-launch orders leaves the night-order lift at +0.097 and the total margin difference before store cost at −₹7.06 (95% CI −₹12.23 to −₹1.89).
 
 ## Bonus: do night users order more by day?
 Night users placed 3.44 day orders each since launch, the same as all other assigned users (3.44, including those with none). This is descriptive, not causal.
