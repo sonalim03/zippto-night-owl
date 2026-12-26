@@ -54,6 +54,9 @@ Weekly lift in night orders, weeks 1 to 8: 36.6%, 27.2%, 12.0%, 14.4%, 10.2%, 12
 ## Bonus: do night users order more by day?
 No. Since launch they placed 3.44 day orders each, against 3.62 for other ordering customers. This is descriptive, not causal.
 
+## Bonus: do night users order more by day?
+No. Since launch they placed 3.44 day orders each, against 3.62 for other ordering customers. This is descriptive, not causal.
+
 ## AI judgment
 - AI (Claude) wrote the cleaning SQL, analysis, dashboard and this draft.
 - Error: its first refund join ignored the `-R` suffix and reported a 0% refund rate. The impossible result exposed it; the corrected rates are 1.81% day and 2.72% night.
