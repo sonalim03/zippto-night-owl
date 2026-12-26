@@ -54,8 +54,16 @@ Weekly lift in night orders, weeks 1 to 8: 36.6%, 27.2%, 12.0%, 14.4%, 10.2%, 12
 ## Bonus: do night users order more by day?
 No. Since launch they placed 3.44 day orders each, against 3.62 for other ordering customers. This is descriptive, not causal.
 
-## Bonus: do night users order more by day?
-No. Since launch they placed 3.44 day orders each, against 3.62 for other ordering customers. This is descriptive, not causal.
+## Bonus: 4-week night demand forecast
+
+| Week starting | Forecast night orders |
+|---|---|
+| 23 Nov | 3,570 |
+| 30 Nov | 3,570 |
+| 7 Dec | 3,570 |
+| 14 Dec | 3,570 |
+
+Method (`forecast.py`): average of the last 28 days, adjusted for day of week. Backtest on the last 14 days: 3.2% average daily error. Daily uncertainty is roughly ±35 orders, and likely wider further ahead. It assumes the current offer continues; ending free delivery would probably lower demand. It does not model holidays or trend.
 
 ## AI judgment
 - AI (Claude) wrote the cleaning SQL, analysis, dashboard and this draft.
