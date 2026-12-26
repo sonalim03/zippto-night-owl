@@ -1,6 +1,25 @@
 # Answer table
 Tables `o`, `f`, `city_cm` are built in queries.sql.
 
+
+## Summary
+| Q | Question | Answer |
+|---|---|---|
+| 1 | Delivered orders | 316,981 |
+| 2 | Net GMV by city since launch (₹) | Bengaluru 32,123,771.74; Mumbai 29,164,027.49; Gurugram 17,017,372.66; Hyderabad 16,815,852.52 |
+| 3 | Night share of orders | 16.89% |
+| 4 | AOV night / day | ₹475.08 / ₹575.30 |
+| 5 | On-time night / day | 80.31% / 66.58% |
+| 6 | Margin per order night / day | −₹21.52 / ₹97.17 |
+| 7 | Most negative night city | Hyderabad (−₹52.14) |
+| 8 | Night repeat rate | 85.72% |
+| 9 | Refund rate night / day | 2.72% / 1.81% |
+| 10 | Duplicate rows removed | 3,702 |
+| 11 | Raw rows in UTC | 102,224 |
+| 12 | Night orders per user, free / control / lift | 0.747 / 0.650 / 14.85% |
+
+Queries for each answer are below.
+
 ## Q1
 ```sql
 SELECT count(*) n FROM o
