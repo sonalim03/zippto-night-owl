@@ -38,6 +38,18 @@ Margin = 22% × (GMV − discount) + delivery fee − rider − ₹7 packaging �
 | 16-20 | 97.0 | 98.3 | 97.9 | 97.3 |
 | 20-24 | 94.4 | 95.4 | 95.7 | 95.5 |
 
+| Per order since launch (₹) | Night | Day |
+|---|---|---|
+| GMV | 475.08 | 575.30 |
+| Discount | 10.84 | 11.73 |
+| 22% of (GMV − discount) | 102.13 | 123.99 |
+| Delivery fee | 11.58 | 15.00 |
+| Net revenue | 113.71 | 138.99 |
+| Rider | 58.00 | 34.81 |
+| Packaging | 7.00 | 7.00 |
+| Night store cost | 70.23 | 0.00 |
+| **Contribution margin** | **−21.52** | **97.17** |
+
 ## Experiment
 Split 21,098 / 20,902 (SRM p=0.34). Pre-launch orders per user are balanced (p=0.83), as is city mix. Conversion, night AOV and day orders show no significant difference. Night orders per user: +0.097 (95% CI 0.067 to 0.126). Full output: `experiment.py`. The fading lift is consistent with a novelty effect.
 
@@ -51,8 +63,10 @@ Split 21,098 / 20,902 (SRM p=0.34). Pre-launch orders per user are balanced (p=0
 
 Weekly lift in night orders, weeks 1 to 8: 36.6%, 27.2%, 12.0%, 14.4%, 10.2%, 12.5%, 7.5%, 0.0%.
 
+One imbalance: 86.8% of the free group had ordered before launch, against 85.8% of control (p = 0.002). Adjusting for pre-launch orders leaves the night-order lift at +0.097 and the total margin difference before store cost at −₹7.06 (95% CI −₹12.24 to −₹1.89).
+
 ## Bonus: do night users order more by day?
-No. Since launch they placed 3.44 day orders each, against 3.62 for other ordering customers. This is descriptive, not causal.
+Night users placed 3.44 day orders each since launch, the same as all other assigned users (3.44, including those with none). This is descriptive, not causal.
 
 ## Bonus: 4-week night demand forecast
 
@@ -70,3 +84,4 @@ Method (`forecast.py`): average of the last 28 days, adjusted for day of week. B
 - Error: its first refund join ignored the `-R` suffix and reported a 0% refund rate. The impossible result exposed it; the corrected rates are 1.81% day and 2.72% night.
 - Also wrong: AI gave old Q2 values as the expected answer, and first split night store cost equally across cities.
 - My own checks: I ran the cleaning, the 12 questions, margin and experiment in my own Colab notebook (zippto_night_owl_analysis.ipynb, code supplied by AI); the results matched.
+- Also wrong: AI's first day-order comparison (3.44 vs 3.62) left out users with no orders, and its balance check missed the pre-launch ordering share.
